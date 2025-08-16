@@ -1,0 +1,103 @@
+/* ===== Estilo geral ===== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e1e; /* fundo escuro */
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  
+  /* ===== Cabeçalho ===== */
+  header {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(90deg, #3b4cca, #2a2a72);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  }
+  
+  h1 {
+    color: #ffcb05; /* amarelo Pokémon */
+    margin: 0;
+    text-shadow: 2px 2px 4px #000;
+  }
+  
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 10px;
+    background-color: #ffcb05;
+    color: #2a2a72;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(255,203,5,0.7);
+    transition: transform 0.2s, background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #ffdf5e;
+    transform: scale(1.05);
+  }
+  
+  /* ===== Área dos Pokémon ===== */
+  main {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 20px;
+    overflow-x: auto;
+  }
+  
+  #timePokemon {
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+  }
+  
+  /* ===== Card do Pokémon ===== */
+  .pokemon-card {
+    background: linear-gradient(180deg, #2a2a72, #1e1e1e);
+    border: 2px solid #3b4cca;
+    border-radius: 10px;
+    padding: 10px;
+    width: 150px;
+    box-shadow: 0 0 15px rgba(59, 76, 202, 0.6);
+    text-align: center;
+    flex-shrink: 0;
+    color: #fff;
+  }
+  
+  .pokemon-card img {
+    width: 100px;
+    filter: drop-shadow(2px 2px 4px #000);
+  }
+  
+  .pokemon-card h3 {
+    margin-bottom: 5px;
+    color: #ffcb05;
+    text-shadow: 1px 1px 2px #000;
+  }
+  
+  .pokemon-card p {
+    margin: 5px 0;
+    font-size: 14px;
+  }
+  
+  .pokemon-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0 0;
+    font-size: 13px;
+    text-align: left;
+  }
+  
+  .pokemon-card ul li {
+    margin: 2px 0;
+    color: #dcdcdc;
+  }
+  
